@@ -1,0 +1,48 @@
+# ~/.config/matplotlib/matplotlibrc
+
+figure.figsize : 4, 2
+figure.dpi     : 200
+
+font.family    : serif
+font.serif     : Latin Modern Roman
+font.size      : 10
+axes.titlesize : 12
+axes.labelsize : 11
+legend.fontsize: 9
+
+lines.linewidth : 1.2
+lines.markersize: 5
+
+xtick.direction     : in
+xtick.top           : True
+xtick.bottom        : True
+xtick.major.size    : 5
+xtick.minor.size    : 3
+xtick.minor.visible : True
+xtick.major.width   : 1.0
+xtick.minor.width   : 0.8
+
+ytick.direction     : in
+ytick.left          : True
+ytick.right         : True
+ytick.major.size    : 5
+ytick.minor.size    : 3
+ytick.minor.visible : True
+ytick.major.width   : 1.0
+ytick.minor.width   : 0.8
+
+axes.linewidth  : 1.0
+axes.grid       : True
+grid.linestyle  : :
+grid.linewidth  : 0.8
+grid.alpha      : 0.7
+
+legend.frameon     : False
+legend.framealpha  : 1.0
+legend.fancybox    : False
+legend.shadow      : False
+
+errorbar.capsize   : 4
+
+text.usetex       : False
+mathtext.fontset  : cm
